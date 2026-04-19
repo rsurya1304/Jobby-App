@@ -1,0 +1,40 @@
+.navbar {
+  background-color: #272727;
+  display: flex;
+  padding: 15px;
+  align-items: center;
+  justify-content: space-between;
+  height: 10vh;
+}
+.desktop-layout {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+.nav-items {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  list-style-type: none;
+}
+.nav-link {
+  text-decoration: none;
+  color: white;
+}
+
+.nav-item {
+  color: white;
+  font-weight: 300;
+  font-size: 20px;
+}
+.logout-button {
+  background-color: #4f46e5;
+  border: none;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  padding: 0px 30px;
+  border-radius: 10px;
+  height: 40px;
+}
